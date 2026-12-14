@@ -1,0 +1,28 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.bak
+*.autosave
+
+# MATLAB generated files
+*.mex*
+*.slxc
+slprj/
+codegen/
+matlab_crash_dump*
+octave-workspace
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
